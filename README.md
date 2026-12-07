@@ -1,6 +1,6 @@
 # Sudoku - Web/Mob Compatible Application  
 
-A modern Flask-based Sudoku puzzle solver and game platform with an intuitive web interface, **built with GitHub Copilot** 🤖 xo
+A modern Flask-based Sudoku puzzle solver and game platform with an intuitive web interface, **built with GitHub Copilot** 🤖 
 
 ---
 
@@ -13,8 +13,6 @@ You've successfully built a fully functional Sudoku app with Python and Flask fr
 - 🎨 Great styling & smooth gameplay
 - 🧠 Smart use of GitHub Copilot with your own critical thinking
 - 🎯 Polished user experience with hints, scoring, dark mode, and more!
-
-> *You didn't just write code, you built something to be genuinely proud of! This is what great development looks like. Keep building, keep learning, and never stop challenging yourself! 💪⭐✨*
 
 ---
 
